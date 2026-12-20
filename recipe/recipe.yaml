@@ -19,7 +19,7 @@ source:
     - 0002-Only-require-the-Python-Development.Module-component.patch
 
 build:
-  number: 4
+  number: 5
   skip: win
   script: ${{ PYTHON }} -m pip install . --no-deps -vv
 
