@@ -1,11 +1,10 @@
 schema_version: 1
 
 context:
-  name: python-gfal2
   version: "1.13.1"
 
 package:
-  name: ${{ name|lower }}
+  name: python-gfal2
   version: ${{ version }}
 
 source:
@@ -19,7 +18,7 @@ source:
     - 0002-Only-require-the-Python-Development.Module-component.patch
 
 build:
-  number: 4
+  number: 5
   skip: win
   script: ${{ PYTHON }} -m pip install . --no-deps -vv
 
@@ -34,7 +33,7 @@ requirements:
     - ${{ stdlib("c") }}
     - cmake
     - make
-    - pkg-config
+    - pkgconf
   host:
     - python
     - pip
